@@ -1,5 +1,5 @@
 ## Commit Message
-**1. Commit Message Structure**
+**1. Basic Structure**
 - 기본적인 커밋 메시지 구조 (각 파트는 빈줄로 구분)
 ```
 제목 ([Type] #Issue Subject)
