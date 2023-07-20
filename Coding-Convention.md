@@ -61,4 +61,6 @@ extension MyViewController: MyViewDelegate{
 1. `viewDidLoad`와 같은 라이프사이클 내에서 뷰 컨트롤러의 `view` 속성을 커스텀뷰 클래스 인스턴스로 교체합니다.
 2. 뷰컨트롤러에서 뷰의 이벤트처리 프로토콜을 채택하여 함수를 구현합니다.
 
-## 
+
+## Reference
+1. [Medium - iOS Development and the Wrong Kind of MVC](https://medium.com/@jimmymandersson/ios-development-and-the-wrong-kind-of-mvc-4e3e2decb82e)
