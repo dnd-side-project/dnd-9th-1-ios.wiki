@@ -35,4 +35,14 @@
 
 SMS, 이메일 중복확인 API 개발
 ```
-참고자료: https://velog.io/@archivvonjang/Git-Commit-Message-Convention
+참고자료: https://velog.io/@archivvonjang/Git-Commit-Message-Convention  
+
+## Git Flow
+![images_kw2577_post_9f1340a8-80f7-4c6a-ada5-d93ab0d877c9_image](https://github.com/dnd-side-project/dnd-9th-1-ios/assets/87434861/c90268d2-d0eb-47f6-ac62-318e70e49dc6)
+
+- master(= main) 브랜치에서 develop 브랜치를 분기한다.
+- 개발자들은 develop 브랜치에 자유롭게 커밋을 한다.
+- 기능 구현이 있는 경우 develop 브랜치에서 feature-* 브랜치를 분기한다.
+- 배포를 준비하기 위해 develop 브랜치에서 release-* 브랜치를 분기한다.
+- 테스트를 진행하면서 발생하는 버그 수정은 release-* 브랜치에 직접 반영한다.
+- 테스트가 완료되면 release 브랜치를 master(main)와 develop에 merge한다.
