@@ -46,3 +46,5 @@ SMS, 이메일 중복확인 API 개발
 - 배포를 준비하기 위해 develop 브랜치에서 release-* 브랜치를 분기한다.
 - 테스트를 진행하면서 발생하는 버그 수정은 release-* 브랜치에 직접 반영한다.
 - 테스트가 완료되면 release 브랜치를 master(main)와 develop에 merge한다.
+
+참고자료: https://velog.io/@kw2577/Git-branch-%EC%A0%84%EB%9E%B5
