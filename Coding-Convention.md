@@ -64,9 +64,24 @@ var name: String
 - 함수 첫번째 인자는 델리게이트 소스객체로 지정하며 아규먼트 레이블은 와일드카드 패턴으로 지정
 
 ```swift
-protocol UserViewDelegate{
-  func scrollViewDelegate(_ scrollView: UIScrollView)
-}
+  // 델리게이트의 소스 객체만을 메서드의 인자로 받는 경우
+    protocol UserScrollViewDelegate {
+        func scrollViewDidScroll(_ scrollView: UIScrollView)
+        func scrollViewShouldScrollToTop(_ scrollView: UIScrollView) -> Bool
+    }
+
+    // 델리게이트의 소스 객체 다음에 추가적인 인자를 받는 경우
+    protocol UserTableViewDelegate {
+        func tableView(
+            _ tableView: UITableView,
+            willDisplayCell cell: Cell,
+            cellForRowAt indexPath: IndexPath)
+        )
+        func tableView(
+            _ tableView: UITableView,
+            numberOfRowsInSection section: Int) -> Int
+        )
+    }
 ```
 
 # 주석
