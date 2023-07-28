@@ -137,3 +137,16 @@ var member: Dictionary<String, String>
 # 파일관리
 - 모듈 `import`는 알파벳 오름차순으로 정렬
 - 중복된 것 제거
+
+# 파일이름
+
+- ✨**약어는 사용하지 않습니다.✨**
+    - Btn → Button
+    - VC → ViewController
+- 애매할 때 팀원들과 상의합니다.
+
+- `Extension` 파일은 ViewController+ 과 같이 명명합니다.
+    
+    ex) HomeViewController+
+    
+- Extenstion 코드들은 우선 같은 파일 안에 넣습니다!
