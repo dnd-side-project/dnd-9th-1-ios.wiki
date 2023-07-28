@@ -37,6 +37,15 @@ SMS, 이메일 중복확인 API 개발
 ```
 참고자료: https://velog.io/@archivvonjang/Git-Commit-Message-Convention  
 
+
+## Pull Request
+1. Issue 완료 시 develop 브랜치로 PR
+2. Message Convention
+```
+[#이슈번호] 작업 내용
+```
+ex) [#5] 팔로우 취소 기능 구현
+
 ## Git Branch 전략  
 ### Git Flow
 |Branch Name|Description|
