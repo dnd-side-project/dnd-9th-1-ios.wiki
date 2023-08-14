@@ -150,3 +150,19 @@ var member: Dictionary<String, String>
     ex) HomeViewController+
     
 - Extenstion 코드들은 우선 같은 파일 안에 넣습니다!
+
+# 230814 업데이트
+
+## 뷰 코드 작성순서
+
+코드 각 섹션은 `MARK`로 구분합니다.
+
+- mark Subviews
+- mark Properties
+- mark Life Cycle
+- mark Function
+    - override
+        - render
+        - configUI
+    - helpers
+- mark @objc Function
