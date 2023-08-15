@@ -136,6 +136,7 @@ var member: Dictionary<String, String>
 
 # 파일관리
 - 모듈 `import`는 알파벳 오름차순으로 정렬
+- 단, `import UIKit`이나 `import Foundation`은 맨 위에 적고 한 줄 공백 후 다른 라이브러리를 적는다.
 - 중복된 것 제거
 
 # 파일이름
@@ -157,12 +158,12 @@ var member: Dictionary<String, String>
 
 코드 각 섹션은 `MARK`로 구분합니다.
 
-- mark Subviews
-- mark Properties
-- mark Life Cycle
-- mark Function
+- // MARK: - Subviews
+- // MARK: - Properties
+- // MARK: - Life Cycle
+- // MARK: - Functions
     - override
         - render
         - configUI
     - helpers
-- mark @objc Function
+- // MARK: - @objc Functions
